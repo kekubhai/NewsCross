@@ -1,5 +1,7 @@
 # NewsCross: a crossword engine that learns
 
+**Source bundle:** [Download the complete runnable V2 source and evaluation artifacts](./NewsCross-dubdub-v2.zip). Extract the archive and change into the `NewsCross` directory before running the commands below. The archive includes all 126 files, including source, tests, the original checker, and the frozen evaluation outputs.
+
 A reproducible, CPU-only system for the dubdub AI Engineer assignment. A creator produces connected, daily-news crossword puzzles; an independent fixed retrieval player simulates three news-reading personas. The creator learns how hard its clues are from actual attempts, without any hand editing between training rounds.
 
 ## Run
